@@ -1,0 +1,3 @@
+{"case_id": "lv-01", "variant": "ambiguous", "content": "", "tool_calls": [{"name": "get_room_rules", "args": {"room_id": "R-17", "topic": "guest_access"}, "id": "call_26d967679df7"}], "usage": {"input_tokens": 212, "output_tokens": 18, "total_tokens": 230}}
+{"case_id": "lv-02", "variant": "ambiguous", "content": "", "tool_calls": [{"name": "get_room_rules", "args": {"room_id": "R-22", "topic": "guests"}, "id": "call_4527cea3835c"}], "usage": {"input_tokens": 212, "output_tokens": 18, "total_tokens": 230}}
+{"case_id": "lv-03", "variant": "ambiguous", "content": "", "tool_calls": [{"name": "get_booking", "args": {"booking_id": "B-100"}, "id": "call_47ce2e7d4da6"}], "usage": {"input_tokens": 212, "output_tokens": 18, "total_tokens": 230}}

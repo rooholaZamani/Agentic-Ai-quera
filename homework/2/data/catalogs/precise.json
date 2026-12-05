@@ -1,0 +1,48 @@
+{
+  "variant": "precise",
+  "tools": [
+    {
+      "name": "get_booking",
+      "description": "Fetch one existing booking by its id (B- and three digits). Use it first for any question about a specific booking. Do not call it when the booking id is missing or ambiguous.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "booking_id"
+        ],
+        "properties": {
+          "booking_id": {
+            "type": "string",
+            "pattern": "^B-[0-9]{3}$"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_room_rules",
+      "description": "Fetch the rule of one room for one topic. Use the room the user named for general questions and the room returned by get_booking for booking questions.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "room_id",
+          "topic"
+        ],
+        "properties": {
+          "room_id": {
+            "type": "string",
+            "pattern": "^R-[0-9]{2}$"
+          },
+          "topic": {
+            "type": "string",
+            "enum": [
+              "guest_access",
+              "equipment",
+              "access_hours"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "variant": "ambiguous",
+  "tools": [
+    {
+      "name": "get_booking",
+      "description": "Gets info.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "booking_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_room_rules",
+      "description": "Looks up rules.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "room_id": {
+            "type": "string"
+          },
+          "topic": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

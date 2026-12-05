@@ -1,0 +1,128 @@
+[
+  {
+    "rule_id": "RR-17-GUEST",
+    "room_id": "R-17",
+    "topic": "guest_access",
+    "rule": {
+      "kind": "guest_limit",
+      "max_guests": 1,
+      "requires_host": true
+    }
+  },
+  {
+    "rule_id": "RR-17-EQUIP",
+    "room_id": "R-17",
+    "topic": "equipment",
+    "rule": {
+      "kind": "equipment_list",
+      "items": [
+        "projector",
+        "whiteboard"
+      ]
+    }
+  },
+  {
+    "rule_id": "RR-22-HOURS",
+    "room_id": "R-22",
+    "topic": "access_hours",
+    "rule": {
+      "kind": "local_hours",
+      "opens_at": "10:00",
+      "closes_at": "17:00"
+    }
+  },
+  {
+    "rule_id": "RR-18-EQUIP",
+    "room_id": "R-18",
+    "topic": "equipment",
+    "rule": {
+      "kind": "equipment_list",
+      "items": [
+        "whiteboard"
+      ]
+    }
+  },
+  {
+    "rule_id": "RR-31-GUEST",
+    "room_id": "R-31",
+    "topic": "guest_access",
+    "rule": {
+      "kind": "guest_limit",
+      "max_guests": 2,
+      "requires_host": false
+    }
+  },
+  {
+    "rule_id": "RR-31-HOURS",
+    "room_id": "R-31",
+    "topic": "access_hours",
+    "rule": {
+      "kind": "local_hours",
+      "opens_at": "08:00",
+      "closes_at": "20:00"
+    }
+  },
+  {
+    "rule_id": "RR-31-EQUIP",
+    "room_id": "R-31",
+    "topic": "equipment",
+    "rule": {
+      "kind": "equipment_list",
+      "items": []
+    }
+  },
+  {
+    "rule_id": "RR-08-GUEST",
+    "room_id": "R-08",
+    "topic": "guest_access",
+    "rule": {
+      "kind": "guest_limit",
+      "max_guests": 0,
+      "requires_host": true
+    }
+  },
+  {
+    "rule_id": "RR-08-EQUIP",
+    "room_id": "R-08",
+    "topic": "equipment",
+    "rule": {
+      "kind": "equipment_list",
+      "items": [
+        "microphone",
+        "speaker",
+        "camera"
+      ]
+    }
+  },
+  {
+    "rule_id": "RR-08-HOURS",
+    "room_id": "R-08",
+    "topic": "access_hours",
+    "rule": {
+      "kind": "local_hours",
+      "opens_at": "09:00",
+      "closes_at": "18:00"
+    }
+  },
+  {
+    "rule_id": "RR-45-HOURS",
+    "room_id": "R-45",
+    "topic": "access_hours",
+    "rule": {
+      "kind": "local_hours",
+      "opens_at": "07:30",
+      "closes_at": "12:00"
+    }
+  },
+  {
+    "rule_id": "RR-45-EQUIP",
+    "room_id": "R-45",
+    "topic": "equipment",
+    "rule": {
+      "kind": "equipment_list",
+      "items": [
+        "whiteboard"
+      ]
+    }
+  }
+]

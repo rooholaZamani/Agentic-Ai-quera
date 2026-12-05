@@ -1,0 +1,2 @@
+{"case_id": "lv-01", "intake": {"intent": "booking_policy", "booking_id": "B-104", "room_id": null, "topic": "guest_access", "missing_fields": []}}
+{"case_id": "lv-02", "intake": {"intent": "booking_policy", "booking_id": "B-140", "room_id": null, "topic": "guest_access", "missing_fields": []}}

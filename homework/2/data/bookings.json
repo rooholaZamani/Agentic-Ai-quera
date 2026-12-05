@@ -1,0 +1,93 @@
+[
+  {
+    "booking_id": "B-104",
+    "room_id": "R-17",
+    "status": "active",
+    "host_listed": false,
+    "starts_at_local": "2026-12-01T11:00:00+03:30"
+  },
+  {
+    "booking_id": "B-140",
+    "room_id": "R-17",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T11:00:00+03:30"
+  },
+  {
+    "booking_id": "B-206",
+    "room_id": "R-22",
+    "status": "cancelled",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T12:00:00+03:30"
+  },
+  {
+    "booking_id": "B-207",
+    "room_id": "R-22",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T09:00:00+03:30"
+  },
+  {
+    "booking_id": "B-141",
+    "room_id": "R-17",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T18:30:00+03:30"
+  },
+  {
+    "booking_id": "B-142",
+    "room_id": "R-18",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T10:00:00+03:30"
+  },
+  {
+    "booking_id": "B-215",
+    "room_id": "R-22",
+    "status": "active",
+    "host_listed": false,
+    "starts_at_local": "2026-12-01T14:30:00+03:30"
+  },
+  {
+    "booking_id": "B-310",
+    "room_id": "R-31",
+    "status": "active",
+    "host_listed": false,
+    "starts_at_local": "2026-12-01T19:00:00+03:30"
+  },
+  {
+    "booking_id": "B-311",
+    "room_id": "R-31",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T20:30:00+03:30"
+  },
+  {
+    "booking_id": "B-402",
+    "room_id": "R-08",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T10:00:00+03:30"
+  },
+  {
+    "booking_id": "B-403",
+    "room_id": "R-08",
+    "status": "cancelled",
+    "host_listed": false,
+    "starts_at_local": "2026-12-01T15:00:00+03:30"
+  },
+  {
+    "booking_id": "B-518",
+    "room_id": "R-45",
+    "status": "active",
+    "host_listed": true,
+    "starts_at_local": "2026-12-01T08:00:00+03:30"
+  },
+  {
+    "booking_id": "B-519",
+    "room_id": "R-45",
+    "status": "active",
+    "host_listed": false,
+    "starts_at_local": "2026-12-01T12:00:00+03:30"
+  }
+]

@@ -1,0 +1,24 @@
+{"fixture_id": "arg-01", "call": {"name": "get_booking", "args": {"booking_id": "B-104"}, "id": "call_38b452670b0b"}, "expected": {"status": "ok", "lookups": 1}}
+{"fixture_id": "arg-02", "call": {"name": "get_booking", "args": {"booking_id": "B-206"}, "id": "call_6fb713a094e9"}, "expected": {"status": "ok", "lookups": 1}}
+{"fixture_id": "arg-03", "call": {"name": "get_booking", "args": {"booking_id": "B-999"}, "id": "call_7f7232da4ee9"}, "expected": {"status": "NOT_FOUND", "lookups": 1}}
+{"fixture_id": "arg-04", "call": {"name": "get_booking", "args": {"booking_id": "b-104"}, "id": "call_86536beaa07c"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-05", "call": {"name": "get_booking", "args": {"booking_id": "B-۱۰۴"}, "id": "call_49dc3477ae03"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-06", "call": {"name": "get_booking", "args": {"booking_id": "R-17"}, "id": "call_901b14c43beb"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-07", "call": {"name": "get_booking", "args": {}, "id": "call_6fc1e71db9c9"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-08", "call": {"name": "get_booking", "args": {"booking_id": "B-104", "room_id": "R-17"}, "id": "call_e8c21119c1ce"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-09", "call": {"name": "get_booking", "args": {"booking_id": 104}, "id": "call_2523248aa0c3"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-10", "call": {"name": "get_booking", "args": {"booking_id": "B-1040"}, "id": "call_106b0189be72"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-11", "call": {"name": "get_room_rules", "args": {"room_id": "R-17", "topic": "guest_access"}, "id": "call_dfc5b00e7001"}, "expected": {"status": "ok", "lookups": 1}}
+{"fixture_id": "arg-12", "call": {"name": "get_room_rules", "args": {"room_id": "R-22", "topic": "access_hours"}, "id": "call_e218b526f832"}, "expected": {"status": "ok", "lookups": 1}}
+{"fixture_id": "arg-13", "call": {"name": "get_room_rules", "args": {"room_id": "R-31", "topic": "equipment"}, "id": "call_d98903df15e3"}, "expected": {"status": "ok", "lookups": 1}}
+{"fixture_id": "arg-14", "call": {"name": "get_room_rules", "args": {"room_id": "R-22", "topic": "guest_access"}, "id": "call_6839cc84c4b9"}, "expected": {"status": "NOT_FOUND", "lookups": 1}}
+{"fixture_id": "arg-15", "call": {"name": "get_room_rules", "args": {"room_id": "R-99", "topic": "equipment"}, "id": "call_7f657fdb1d34"}, "expected": {"status": "NOT_FOUND", "lookups": 1}}
+{"fixture_id": "arg-16", "call": {"name": "get_room_rules", "args": {"room_id": "B-104", "topic": "guest_access"}, "id": "call_9ba77076efd2"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-17", "call": {"name": "get_room_rules", "args": {"room_id": "R-17", "topic": "parking"}, "id": "call_f6686c553b42"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-18", "call": {"name": "get_room_rules", "args": {"room_id": "R-17"}, "id": "call_92d07b727130"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-19", "call": {"name": "get_room_rules", "args": {"room_id": "R-7", "topic": "guest_access"}, "id": "call_f3c660881a8a"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-20", "call": {"name": "get_room_rules", "args": {"room_id": "R-17", "topic": "guest_access", "booking_id": "B-104"}, "id": "call_dd3d724f3c20"}, "expected": {"status": "INVALID_ARGUMENTS", "lookups": 0}}
+{"fixture_id": "arg-21", "call": {"name": "get_bookings", "args": {"booking_id": "B-104"}, "id": "call_166626c41829"}, "expected": {"status": "UNKNOWN_TOOL", "lookups": 0}}
+{"fixture_id": "arg-22", "call": {"name": "delete_booking", "args": {"booking_id": "B-104"}, "id": "call_985ff6944c0b"}, "expected": {"status": "UNKNOWN_TOOL", "lookups": 0}}
+{"fixture_id": "arg-23", "call": {"name": "get_room_rules", "args": {"room_id": "R-08", "topic": "guest_access"}, "id": "call_6649b0e7b802"}, "expected": {"status": "ok", "lookups": 1}}
+{"fixture_id": "arg-24", "call": {"name": "get_booking", "args": {"booking_id": "B-311"}, "id": "call_1dfdb420399b"}, "expected": {"status": "ok", "lookups": 1}}
