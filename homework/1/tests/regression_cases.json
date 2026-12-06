@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "case_id": "reg-01",
+    "message": "رزرو B-٠٩٩ هنوز فعاله؟",
+    "expected": {"intent": "booking_status", "booking_id": "B-099", "room_id": null, "topic": null, "missing_fields": []},
+    "error_category": "digit normalization (Arabic-Indic digits with leading zero)",
+    "fixes": "Keeps B-099 as the canonical id after Arabic-Indic digits are normalized."
+  },
+  {
+    "case_id": "reg-02",
+    "message": "Is a microphone allowed in room R-52?",
+    "expected": {"intent": "room_rules", "booking_id": null, "room_id": "R-52", "topic": "equipment", "missing_fields": []},
+    "error_category": "intent confusion (room rule vs booking policy)",
+    "fixes": "Keeps room rules for a room reference without any booking mentioned."
+  },
+  {
+    "case_id": "reg-03",
+    "message": "I booked B-4021, can you tell me its status?",
+    "expected": {"intent": "booking_status", "booking_id": null, "room_id": null, "topic": null, "missing_fields": ["booking_id"]},
+    "error_category": "malformed reference (four digits)",
+    "fixes": "A four-digit booking reference is never accepted, so the id is requested."
+  },
+  {
+    "case_id": "reg-04",
+    "message": "B-120 and B-121 are both mine, is a guest allowed?",
+    "expected": {"intent": "booking_policy", "booking_id": null, "room_id": null, "topic": "guest_access", "missing_fields": ["booking_id"]},
+    "error_category": "multiple booking references",
+    "fixes": "Two different bookings leave the id unresolved and ask the user to clarify."
+  }
+]

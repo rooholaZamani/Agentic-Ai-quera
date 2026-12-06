@@ -1,0 +1,11 @@
+homework/1/.venv/
+homework/2/.venv/
+homework/3/.venv/
+me/.venvarm/
+homework/1/.venvarm/
+homework/2/.venvarm/
+homework/3/.venvarm/
+
+.env
+__pycache__/
+*.py[cod]
