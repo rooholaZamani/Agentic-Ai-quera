@@ -6,6 +6,5 @@ homework/1/.venvarm/
 homework/2/.venvarm/
 homework/3/.venvarm/
 
-.env
 __pycache__/
 *.py[cod]

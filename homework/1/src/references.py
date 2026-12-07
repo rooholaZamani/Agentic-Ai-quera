@@ -9,9 +9,6 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import re
 
-from typeguard import value
-
-
 @dataclass
 class References:
     booking_ids: list[str] = field(default_factory=list)
