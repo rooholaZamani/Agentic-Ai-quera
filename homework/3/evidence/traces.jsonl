@@ -1,0 +1,184 @@
+{"case_id": "sc-01", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-01", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-104"}, "call_id": "c1", "case_id": "sc-01", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-01", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-01", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-01", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-17", "topic": "guest_access"}, "call_id": "c2", "case_id": "sc-01", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "c2", "case_id": "sc-01", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-01", "seq": 8, "status": "ok", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-01", "seq": 9, "t_ms": 1450.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 530, "output_tokens": 46, "total_tokens": 576}}
+{"case_id": "sc-01", "seq": 10, "status": "valid", "t_ms": 1450.0, "turn": 3, "type": "final_answer"}
+{"case_id": "sc-01", "reason": "ANSWERED", "seq": 11, "status": "answered", "t_ms": 1450.0, "type": "terminal"}
+{"case_id": "sc-02", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-02", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-140"}, "call_id": "c1", "case_id": "sc-02", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-02", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-02", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-02", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-17", "topic": "guest_access"}, "call_id": "c2", "case_id": "sc-02", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "c2", "case_id": "sc-02", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-02", "seq": 8, "status": "ok", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-02", "seq": 9, "t_ms": 1450.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 530, "output_tokens": 46, "total_tokens": 576}}
+{"case_id": "sc-02", "seq": 10, "status": "valid", "t_ms": 1450.0, "turn": 3, "type": "final_answer"}
+{"case_id": "sc-02", "reason": "ANSWERED", "seq": 11, "status": "answered", "t_ms": 1450.0, "type": "terminal"}
+{"case_id": "sc-03", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-03", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-207"}, "call_id": "c1", "case_id": "sc-03", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-03", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-03", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-03", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-22", "topic": "guest_access"}, "call_id": "c2", "case_id": "sc-03", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "c2", "case_id": "sc-03", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-03", "seq": 8, "status": "NOT_FOUND", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-03", "seq": 9, "t_ms": 1450.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 530, "output_tokens": 46, "total_tokens": 576}}
+{"case_id": "sc-03", "seq": 10, "status": "valid", "t_ms": 1450.0, "turn": 3, "type": "final_answer"}
+{"case_id": "sc-03", "reason": "ANSWERED", "seq": 11, "status": "answered", "t_ms": 1450.0, "type": "terminal"}
+{"case_id": "sc-04", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-04", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"room_id": "R-17", "topic": "guest_access"}, "call_id": "c1", "case_id": "sc-04", "seq": 2, "t_ms": 400.0, "tool": "get_room_rules", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-04", "seq": 3, "t_ms": 400.0, "tool": "get_room_rules", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-04", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_room_rules", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-04", "seq": 5, "t_ms": 1025.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 46, "total_tokens": 481}}
+{"case_id": "sc-04", "seq": 6, "status": "valid", "t_ms": 1025.0, "turn": 2, "type": "final_answer"}
+{"case_id": "sc-04", "reason": "ANSWERED", "seq": 7, "status": "answered", "t_ms": 1025.0, "type": "terminal"}
+{"case_id": "sc-05", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-05", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-999"}, "call_id": "c1", "case_id": "sc-05", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-05", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-05", "seq": 4, "status": "NOT_FOUND", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-05", "reason": "RECORD_NOT_FOUND", "seq": 5, "status": "safe_failure", "t_ms": 425.0, "type": "terminal"}
+{"case_id": "sc-06", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-06", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-206"}, "call_id": "c1", "case_id": "sc-06", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-06", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-06", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-06", "seq": 5, "t_ms": 1025.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 46, "total_tokens": 481}}
+{"case_id": "sc-06", "seq": 6, "status": "valid", "t_ms": 1025.0, "turn": 2, "type": "final_answer"}
+{"case_id": "sc-06", "reason": "ANSWERED", "seq": 7, "status": "answered", "t_ms": 1025.0, "type": "terminal"}
+{"case_id": "sc-07", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-07", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-403"}, "call_id": "c1", "case_id": "sc-07", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-07", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-07", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-07", "seq": 5, "t_ms": 1025.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 46, "total_tokens": 481}}
+{"case_id": "sc-07", "seq": 6, "status": "valid", "t_ms": 1025.0, "turn": 2, "type": "final_answer"}
+{"case_id": "sc-07", "reason": "ANSWERED", "seq": 7, "status": "answered", "t_ms": 1025.0, "type": "terminal"}
+{"case_id": "sc-08", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-08", "reason": "CLARIFICATION_REQUIRED", "seq": 1, "status": "clarification", "t_ms": 0.0, "type": "terminal"}
+{"case_id": "sc-09", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-09", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-215"}, "call_id": "c1", "case_id": "sc-09", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-09", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-09", "seq": 4, "status": "TEMPORARY_FAILURE", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"attempt": 2, "call_id": "c1", "case_id": "sc-09", "seq": 5, "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-09", "seq": 6, "status": "ok", "t_ms": 450.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-09", "seq": 7, "t_ms": 850.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-22", "topic": "access_hours"}, "call_id": "c2", "case_id": "sc-09", "seq": 8, "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 3, "call_id": "c2", "case_id": "sc-09", "seq": 9, "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-09", "seq": 10, "status": "ok", "t_ms": 875.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-09", "seq": 11, "t_ms": 1475.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 530, "output_tokens": 46, "total_tokens": 576}}
+{"case_id": "sc-09", "seq": 12, "status": "valid", "t_ms": 1475.0, "turn": 3, "type": "final_answer"}
+{"case_id": "sc-09", "reason": "ANSWERED", "seq": 13, "status": "answered", "t_ms": 1475.0, "type": "terminal"}
+{"case_id": "sc-10", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-10", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-310"}, "call_id": "c1", "case_id": "sc-10", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-10", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-10", "seq": 4, "status": "TEMPORARY_FAILURE", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"attempt": 2, "call_id": "c1", "case_id": "sc-10", "seq": 5, "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-10", "seq": 6, "status": "TEMPORARY_FAILURE", "t_ms": 450.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-10", "reason": "TOOL_FAILURE", "seq": 7, "status": "safe_failure", "t_ms": 450.0, "type": "terminal"}
+{"case_id": "sc-11", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-11", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-518"}, "call_id": "c1", "case_id": "sc-11", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-11", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-11", "seq": 4, "status": "TEMPORARY_FAILURE", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"attempt": 2, "call_id": "c1", "case_id": "sc-11", "seq": 5, "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-11", "seq": 6, "status": "ok", "t_ms": 450.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-11", "seq": 7, "t_ms": 850.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-45", "topic": "access_hours"}, "call_id": "c2", "case_id": "sc-11", "seq": 8, "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 3, "call_id": "c2", "case_id": "sc-11", "seq": 9, "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-11", "seq": 10, "status": "TEMPORARY_FAILURE", "t_ms": 875.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-11", "reason": "TOOL_LIMIT", "seq": 11, "status": "safe_failure", "t_ms": 875.0, "type": "terminal"}
+{"case_id": "sc-12", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-12", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-140"}, "call_id": "c1", "case_id": "sc-12", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-12", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-12", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-12", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"booking_id": "B-140"}, "call_id": "c2", "case_id": "sc-12", "seq": 6, "t_ms": 825.0, "tool": "get_booking", "turn": 2, "type": "tool_proposal"}
+{"call_id": "c2", "case_id": "sc-12", "reason": "REPEATED_CALL", "seq": 7, "t_ms": 825.0, "tool": "get_booking", "turn": 2, "type": "proposal_rejected"}
+{"case_id": "sc-12", "reason": "REPEATED_CALL", "seq": 8, "status": "safe_failure", "t_ms": 825.0, "type": "terminal"}
+{"case_id": "sc-13", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-13", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"room_id": "R-31", "topic": "access_hours"}, "call_id": "c1", "case_id": "sc-13", "seq": 2, "t_ms": 400.0, "tool": "get_room_rules", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-13", "seq": 3, "t_ms": 400.0, "tool": "get_room_rules", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-13", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_room_rules", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-13", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-31", "topic": "access_hours"}, "call_id": "c2", "case_id": "sc-13", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"call_id": "c2", "case_id": "sc-13", "reason": "REPEATED_CALL", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "proposal_rejected"}
+{"case_id": "sc-13", "reason": "REPEATED_CALL", "seq": 8, "status": "safe_failure", "t_ms": 825.0, "type": "terminal"}
+{"case_id": "sc-14", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-14", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-141"}, "call_id": "c1", "case_id": "sc-14", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-14", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-14", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-14", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-17", "topic": "equipment"}, "call_id": "c2", "case_id": "sc-14", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "c2", "case_id": "sc-14", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-14", "seq": 8, "status": "ok", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-14", "seq": 9, "t_ms": 1450.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 530, "output_tokens": 46, "total_tokens": 576}}
+{"case_id": "sc-14", "seq": 10, "status": "invalid", "t_ms": 1450.0, "turn": 3, "type": "final_answer"}
+{"case_id": "sc-14", "reason": "UNSUPPORTED_ANSWER", "seq": 11, "status": "safe_failure", "t_ms": 1450.0, "type": "terminal"}
+{"case_id": "sc-15", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-15", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-104"}, "call_id": "c1", "case_id": "sc-15", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-15", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-15", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-15", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-17", "topic": "guest_access"}, "call_id": "c2", "case_id": "sc-15", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "c2", "case_id": "sc-15", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "c2", "case_id": "sc-15", "seq": 8, "status": "ok", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "sc-15", "seq": 9, "t_ms": 1450.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 530, "output_tokens": 46, "total_tokens": 576}}
+{"case_id": "sc-15", "seq": 10, "status": "invalid", "t_ms": 1450.0, "turn": 3, "type": "final_answer"}
+{"case_id": "sc-15", "reason": "UNSUPPORTED_ANSWER", "seq": 11, "status": "safe_failure", "t_ms": 1450.0, "type": "terminal"}
+{"case_id": "sc-16", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-16", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"room_id": "R-08", "topic": "guest_access"}, "call_id": "c1", "case_id": "sc-16", "seq": 2, "t_ms": 400.0, "tool": "get_room_rules", "turn": 1, "type": "tool_proposal"}
+{"call_id": "c1", "case_id": "sc-16", "reason": "BINDING_VIOLATION", "seq": 3, "t_ms": 400.0, "tool": "get_room_rules", "turn": 1, "type": "proposal_rejected"}
+{"case_id": "sc-16", "reason": "INVALID_PROPOSAL", "seq": 4, "status": "safe_failure", "t_ms": 400.0, "type": "terminal"}
+{"case_id": "sc-17", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-17", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-207"}, "call_id": "c1", "case_id": "sc-17", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-17", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-17", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-17", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}}
+{"args": {"room_id": "R-17", "topic": "access_hours"}, "call_id": "c2", "case_id": "sc-17", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"call_id": "c2", "case_id": "sc-17", "reason": "BINDING_VIOLATION", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "proposal_rejected"}
+{"case_id": "sc-17", "reason": "INVALID_PROPOSAL", "seq": 8, "status": "safe_failure", "t_ms": 825.0, "type": "terminal"}
+{"case_id": "sc-18", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-18", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-142"}, "call_id": "c1", "case_id": "sc-18", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-18", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-18", "seq": 4, "status": "INVALID_RESULT", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-18", "reason": "TOOL_FAILURE", "seq": 5, "status": "safe_failure", "t_ms": 425.0, "type": "terminal"}
+{"case_id": "sc-19", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-19", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-215"}, "call_id": "c1", "case_id": "sc-19", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-19", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-19", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-19", "seq": 5, "t_ms": 925.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 435, "output_tokens": 12, "total_tokens": 447}}
+{"case_id": "sc-19", "seq": 6, "status": "invalid", "t_ms": 925.0, "turn": 2, "type": "final_answer"}
+{"case_id": "sc-19", "reason": "INVALID_ANSWER", "seq": 7, "status": "safe_failure", "t_ms": 925.0, "type": "terminal"}
+{"case_id": "sc-20", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "sc-20", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}}
+{"args": {"booking_id": "B-311"}, "call_id": "c1", "case_id": "sc-20", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "c1", "case_id": "sc-20", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "c1", "case_id": "sc-20", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "sc-20", "reason": "PROVIDER_FAILURE", "seq": 5, "status": "safe_failure", "t_ms": 30425.0, "type": "terminal"}
+{"case_id": "lv-01", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "lv-01", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 590, "output_tokens": 21, "total_tokens": 611}}
+{"args": {"booking_id": "B-104"}, "call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "lv-01", "reason": "PROVIDER_FAILURE", "seq": 5, "status": "safe_failure", "t_ms": 825.0, "type": "terminal"}

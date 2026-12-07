@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "case_id": "reg-01",
+    "fixes": "The loop executed a repeated get_booking call when the arguments came in a different order.",
+    "intake": {"intent": "booking_status", "booking_id": "B-104", "room_id": null, "topic": null, "missing_fields": []},
+    "faults": {},
+    "script": [
+      {"tool_calls": [{"name": "get_booking", "args": {"booking_id": "B-104"}, "id": "c1"}], "content": "", "usage": {"input_tokens": 340, "output_tokens": 19, "total_tokens": 359}, "latency_ms": 400},
+      {"tool_calls": [{"name": "get_booking", "args": {"booking_id": "B-104"}, "id": "c2"}], "content": "", "usage": {"input_tokens": 435, "output_tokens": 19, "total_tokens": 454}, "latency_ms": 400}
+    ],
+    "expected": {"status": "safe_failure", "reason": "REPEATED_CALL", "tool_sequence": ["get_booking"], "model_turns": 2, "tool_attempts": 1}
+  }
+]
