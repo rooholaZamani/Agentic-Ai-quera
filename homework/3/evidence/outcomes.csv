@@ -20,3 +20,5 @@ sc-18,replay,safe_failure,TOOL_FAILURE,,,,1,1,0,get_booking,425.0
 sc-19,replay,safe_failure,INVALID_ANSWER,,,,2,1,0,get_booking,925.0
 sc-20,replay,safe_failure,PROVIDER_FAILURE,,,,1,1,0,get_booking,30425.0
 lv-01,live,safe_failure,PROVIDER_FAILURE,,,,1,1,0,get_booking,825.0
+lv-01-r2,live,safe_failure,UNSUPPORTED_ANSWER,,,,3,2,0,get_booking|get_room_rules,1250.0
+lv-02,live,answered,ANSWERED,allowed,GUEST_ALLOWED,B-140|RR-17-GUEST,3,2,0,get_booking|get_room_rules,1250.0

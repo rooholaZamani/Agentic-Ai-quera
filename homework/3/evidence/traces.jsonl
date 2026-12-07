@@ -182,3 +182,27 @@
 {"attempt": 1, "call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
 {"call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
 {"case_id": "lv-01", "reason": "PROVIDER_FAILURE", "seq": 5, "status": "safe_failure", "t_ms": 825.0, "type": "terminal"}
+{"case_id": "lv-01-r2", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "lv-01-r2", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 590, "output_tokens": 21, "total_tokens": 611}}
+{"args": {"booking_id": "B-104"}, "call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01-r2", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01-r2", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "call_f84c17b1dc644452ad187e4b857c8cff", "case_id": "lv-01-r2", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "lv-01-r2", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 674, "output_tokens": 27, "total_tokens": 701}}
+{"args": {"room_id": "R-17", "topic": "guest_access"}, "call_id": "call_f9b2aac58a904712919696c1891996b7", "case_id": "lv-01-r2", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "call_f9b2aac58a904712919696c1891996b7", "case_id": "lv-01-r2", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "call_f9b2aac58a904712919696c1891996b7", "case_id": "lv-01-r2", "seq": 8, "status": "ok", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "lv-01-r2", "seq": 9, "t_ms": 1250.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 760, "output_tokens": 58, "total_tokens": 818}}
+{"case_id": "lv-01-r2", "seq": 10, "status": "invalid", "t_ms": 1250.0, "turn": 3, "type": "final_answer"}
+{"case_id": "lv-01-r2", "reason": "UNSUPPORTED_ANSWER", "seq": 11, "status": "safe_failure", "t_ms": 1250.0, "type": "terminal"}
+{"case_id": "lv-02", "seq": 0, "t_ms": 0.0, "type": "run_start"}
+{"case_id": "lv-02", "seq": 1, "t_ms": 400.0, "turn": 1, "type": "model_turn", "usage": {"input_tokens": 590, "output_tokens": 21, "total_tokens": 611}}
+{"args": {"booking_id": "B-140"}, "call_id": "call_77214856cf76427e8ade45378fc3b2d7", "case_id": "lv-02", "seq": 2, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_proposal"}
+{"attempt": 1, "call_id": "call_77214856cf76427e8ade45378fc3b2d7", "case_id": "lv-02", "seq": 3, "t_ms": 400.0, "tool": "get_booking", "turn": 1, "type": "tool_attempt"}
+{"call_id": "call_77214856cf76427e8ade45378fc3b2d7", "case_id": "lv-02", "seq": 4, "status": "ok", "t_ms": 425.0, "tool": "get_booking", "turn": 1, "type": "tool_result"}
+{"case_id": "lv-02", "seq": 5, "t_ms": 825.0, "turn": 2, "type": "model_turn", "usage": {"input_tokens": 674, "output_tokens": 27, "total_tokens": 701}}
+{"args": {"room_id": "R-17", "topic": "guest_access"}, "call_id": "call_daab0a6b51024c08a9d63e70e8443515", "case_id": "lv-02", "seq": 6, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_proposal"}
+{"attempt": 2, "call_id": "call_daab0a6b51024c08a9d63e70e8443515", "case_id": "lv-02", "seq": 7, "t_ms": 825.0, "tool": "get_room_rules", "turn": 2, "type": "tool_attempt"}
+{"call_id": "call_daab0a6b51024c08a9d63e70e8443515", "case_id": "lv-02", "seq": 8, "status": "ok", "t_ms": 850.0, "tool": "get_room_rules", "turn": 2, "type": "tool_result"}
+{"case_id": "lv-02", "seq": 9, "t_ms": 1250.0, "turn": 3, "type": "model_turn", "usage": {"input_tokens": 760, "output_tokens": 56, "total_tokens": 816}}
+{"case_id": "lv-02", "seq": 10, "status": "valid", "t_ms": 1250.0, "turn": 3, "type": "final_answer"}
+{"case_id": "lv-02", "reason": "ANSWERED", "seq": 11, "status": "answered", "t_ms": 1250.0, "type": "terminal"}
