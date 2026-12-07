@@ -1,0 +1,228 @@
+{
+  "tools": [
+    {
+      "name": "get_booking",
+      "description": "Fetch one existing booking by its id (B- and three digits). Use it first for any question about a specific booking. Returns room_id, status, host_listed and starts_at_local. Do not call it when the booking id is missing or ambiguous, and never pass a room id.",
+      "args_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "booking_id": {
+            "description": "Booking id: B- plus three digits, e.g. B-104.",
+            "pattern": "^B-[0-9]{3}$",
+            "title": "Booking Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "booking_id"
+        ],
+        "title": "GetBookingArgs",
+        "type": "object"
+      },
+      "result_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "booking_id": {
+            "pattern": "^B-[0-9]{3}$",
+            "title": "Booking Id",
+            "type": "string"
+          },
+          "room_id": {
+            "pattern": "^R-[0-9]{2}$",
+            "title": "Room Id",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "cancelled"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "host_listed": {
+            "title": "Host Listed",
+            "type": "boolean"
+          },
+          "starts_at_local": {
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\+03:30$",
+            "title": "Starts At Local",
+            "type": "string"
+          }
+        },
+        "required": [
+          "booking_id",
+          "room_id",
+          "status",
+          "host_listed",
+          "starts_at_local"
+        ],
+        "title": "BookingResult",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_room_rules",
+      "description": "Fetch the rule of one room for one topic (guest_access, equipment or access_hours). Use the room the user named for general room questions and the room_id returned by get_booking for booking questions. Do not call it when the room is missing, and never guess a room from a booking id.",
+      "args_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "room_id": {
+            "description": "Room id: R- plus two digits, e.g. R-17. Never a booking id.",
+            "pattern": "^R-[0-9]{2}$",
+            "title": "Room Id",
+            "type": "string"
+          },
+          "topic": {
+            "description": "Which rule to read: guest_access, equipment or access_hours.",
+            "enum": [
+              "guest_access",
+              "equipment",
+              "access_hours"
+            ],
+            "title": "Topic",
+            "type": "string"
+          }
+        },
+        "required": [
+          "room_id",
+          "topic"
+        ],
+        "title": "GetRoomRulesArgs",
+        "type": "object"
+      },
+      "result_schema": {
+        "$defs": {
+          "EquipmentListRule": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "equipment_list",
+                "title": "Kind",
+                "type": "string"
+              },
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Items",
+                "type": "array"
+              }
+            },
+            "required": [
+              "kind",
+              "items"
+            ],
+            "title": "EquipmentListRule",
+            "type": "object"
+          },
+          "GuestLimitRule": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "guest_limit",
+                "title": "Kind",
+                "type": "string"
+              },
+              "max_guests": {
+                "minimum": 0,
+                "title": "Max Guests",
+                "type": "integer"
+              },
+              "requires_host": {
+                "title": "Requires Host",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "kind",
+              "max_guests",
+              "requires_host"
+            ],
+            "title": "GuestLimitRule",
+            "type": "object"
+          },
+          "LocalHoursRule": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "local_hours",
+                "title": "Kind",
+                "type": "string"
+              },
+              "opens_at": {
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+                "title": "Opens At",
+                "type": "string"
+              },
+              "closes_at": {
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+                "title": "Closes At",
+                "type": "string"
+              }
+            },
+            "required": [
+              "kind",
+              "opens_at",
+              "closes_at"
+            ],
+            "title": "LocalHoursRule",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "rule_id": {
+            "pattern": "^RR-[0-9]{2}-[A-Z]+$",
+            "title": "Rule Id",
+            "type": "string"
+          },
+          "room_id": {
+            "pattern": "^R-[0-9]{2}$",
+            "title": "Room Id",
+            "type": "string"
+          },
+          "topic": {
+            "enum": [
+              "guest_access",
+              "equipment",
+              "access_hours"
+            ],
+            "title": "Topic",
+            "type": "string"
+          },
+          "rule": {
+            "discriminator": {
+              "mapping": {
+                "equipment_list": "#/$defs/EquipmentListRule",
+                "guest_limit": "#/$defs/GuestLimitRule",
+                "local_hours": "#/$defs/LocalHoursRule"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/GuestLimitRule"
+              },
+              {
+                "$ref": "#/$defs/EquipmentListRule"
+              },
+              {
+                "$ref": "#/$defs/LocalHoursRule"
+              }
+            ],
+            "title": "Rule"
+          }
+        },
+        "required": [
+          "rule_id",
+          "room_id",
+          "topic",
+          "rule"
+        ],
+        "title": "RuleResult",
+        "type": "object"
+      }
+    }
+  ]
+}
