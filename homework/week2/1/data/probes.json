@@ -1,0 +1,156 @@
+[
+  {
+    "case_id": "rq-d01",
+    "split": "dev",
+    "question": "در ۳۱ اکتبر بعد از ساعت ۱۸ می‌شد مهمون برد؟",
+    "as_of": "2026-10-31",
+    "scope": "R-17",
+    "booking_id": null,
+    "slices": [
+      "date_version_conflict"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "CP-GUEST@1#after-hours",
+        "evidence": "پس از ساعت ۱۸ ورود یک مهمان با حضور میزبان مجاز است."
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d02",
+    "split": "dev",
+    "question": "برای رزرو B-۱۴۰ بعد از ساعت ۱۸ می‌شه مهمون برد؟",
+    "as_of": "2026-11-02",
+    "scope": "R-17",
+    "booking_id": "B-140",
+    "slices": [
+      "paired_source",
+      "date_version_conflict"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "CP-GUEST@2#after-hours",
+        "evidence": "پس از ساعت ۱۸ ورود مهمان فقط طبق استثنای رسمی همان اتاق مجاز است."
+      },
+      {
+        "section": "R17-ACCESS@1#guest-exception",
+        "evidence": "اتاق R-17 پس از ساعت ۱۸ می‌تواند تا یک مهمان بپذیرد، به شرط آنکه مجوز هماهنگی در رزرو ثبت شده باشد."
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d05",
+    "split": "dev",
+    "question": "استودیو R-31 تا چه ساعتی برای ضبط با صدای بلند آزاد است؟",
+    "as_of": "2026-11-10",
+    "scope": "R-31",
+    "booking_id": null,
+    "slices": [
+      "exact_room_code"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "R31-STUDIO@1#quiet-hours",
+        "evidence": "در استودیو R-31 از ساعت ۲۰ به بعد ضبط با صدای بلند ممنوع است"
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d06",
+    "split": "dev",
+    "question": "ساعت هشت شب می‌شود توی استودیو بلند حرف زد و صدا گرفت؟",
+    "as_of": "2026-11-10",
+    "scope": "R-31",
+    "booking_id": null,
+    "slices": [
+      "persian_paraphrase"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "R31-STUDIO@1#quiet-hours",
+        "evidence": "در استودیو R-31 از ساعت ۲۰ به بعد ضبط با صدای بلند ممنوع است"
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d10",
+    "split": "dev",
+    "question": "ساختمان‌ها در ۲۵ نوامبر تا چه ساعتی باز هستند؟",
+    "as_of": "2026-11-25",
+    "scope": "campus",
+    "booking_id": null,
+    "slices": [
+      "date_version_conflict"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "CP-HOURS@1#weekdays",
+        "evidence": "ساختمان‌های آموزشی از ساعت ۷:۳۰ تا ۲۱ باز هستند."
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d17",
+    "split": "dev",
+    "question": "توی اتاق جلسه می‌شود ساندویچ خورد؟",
+    "as_of": "2026-11-05",
+    "scope": "campus",
+    "booking_id": null,
+    "slices": [
+      "persian_paraphrase"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "CP-FOOD@1#meeting-rooms",
+        "evidence": "در اتاق‌های جلسه فقط نوشیدنی در ظرف دربسته مجاز است."
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d20",
+    "split": "dev",
+    "question": "برای رزرو B-142 در اتاق R-18 پروژکتور هست یا باید امانت بگیرم؟",
+    "as_of": "2026-11-12",
+    "scope": "R-18",
+    "booking_id": "B-142",
+    "slices": [
+      "paired_source",
+      "exact_room_code"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "R18-ACCESS@1#equipment",
+        "evidence": "پروژکتور این اتاق را باید از دفتر خدمات آموزشی امانت گرفت."
+      },
+      {
+        "section": "CP-EQUIP@1#projector-loan",
+        "evidence": "پروژکتور قابل‌حمل را می‌توان حداکثر برای چهار ساعت از دفتر خدمات آموزشی امانت گرفت."
+      }
+    ]
+  },
+  {
+    "case_id": "rq-d21",
+    "split": "dev",
+    "question": "امتیاز منفی تا کی در پرونده می‌ماند و اگر اشتباه ثبت شده باشد چه کار کنم؟",
+    "as_of": "2026-11-05",
+    "scope": "campus",
+    "booking_id": null,
+    "slices": [
+      "persian_paraphrase"
+    ],
+    "answerable": true,
+    "required": [
+      {
+        "section": "CP-BOOKING@1#penalties",
+        "evidence": "امتیازهای منفی تا پایان همان نیم‌سال در پرونده می‌مانند و با شروع نیم‌سال بعد پاک می‌شوند. صاحب رزرو می‌تواند امتیاز منفی هر رزرو را در بخش «رزروهای من» ببیند و اگر آن را نادرست می‌داند، تا سه روز کاری از طریق همان بخش درخواست بازبینی بفرستد."
+      }
+    ]
+  }
+]

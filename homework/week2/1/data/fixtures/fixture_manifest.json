@@ -1,0 +1,56 @@
+{
+  "embedding": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dim": 384,
+    "prefixes": {
+      "query": "query: ",
+      "passage": "passage: "
+    },
+    "normalized": true,
+    "rounding": 5,
+    "key": "sha256(model + '\\n' + kind + ': ' + text)"
+  },
+  "reranker": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "max_length": 512,
+    "score": "raw logit (no sigmoid)",
+    "rounding": 4,
+    "key": "sha256(model + '\\n' + query + '\\n' + passage)"
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.23.0"
+  },
+  "tokenizer": "qbc14-words-1",
+  "recipes": {
+    "fixed_window": {
+      "size": 192,
+      "overlap": 32
+    },
+    "heading_aware": {
+      "size": 192,
+      "overlap": 32
+    }
+  },
+  "inputs_sha256": "bc1d781a1797ae23ff569755d8d07de64278a87d58adbc9479b02b92bc9451b8",
+  "counts": {
+    "passages": 90,
+    "queries": 48,
+    "rerank_pairs": 2726
+  },
+  "outputs_sha256": {
+    "e5_vectors.json": "d5a362faec84dec9e0a9a60eb22f0c5a62b5047ce3b1a7c5d36820529055d59c",
+    "rerank_scores.json": "af0f76150552da01f11d18f8686b409374cab7bb131b8eaea6c24681f1672eae"
+  },
+  "item_subset": {
+    "file": "e5_vectors.json",
+    "passages": 86,
+    "queries": 24,
+    "sha256": "92db1f3b475ad9273ffa9b068c8e5c5ec1f7a25dbf78f066dd13eaac2622737a"
+  },
+  "item_inputs": "every chunk text of both recipes for corpus and updates, and the 24 development questions"
+}

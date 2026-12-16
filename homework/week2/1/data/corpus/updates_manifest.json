@@ -1,0 +1,31 @@
+{
+  "documents": [
+    {
+      "doc_id": "R22-ACCESS",
+      "version": "1",
+      "source_path": "updates/r22-access-v1-corrected.md",
+      "title": "دسترسی اتاق R-22",
+      "scope": "R-22",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-EQUIP",
+      "version": "1",
+      "source_path": "updates/cp-equip-v1.md",
+      "title": "امانت تجهیزات",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": "2026-12-15"
+    },
+    {
+      "doc_id": "CP-EQUIP",
+      "version": "2",
+      "source_path": "updates/cp-equip-v2.md",
+      "title": "امانت تجهیزات",
+      "scope": "campus",
+      "effective_from": "2026-12-15",
+      "effective_until": null
+    }
+  ]
+}
