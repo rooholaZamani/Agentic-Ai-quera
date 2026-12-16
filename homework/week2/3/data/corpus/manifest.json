@@ -1,0 +1,175 @@
+{
+  "documents": [
+    {
+      "doc_id": "CP-GUEST",
+      "version": "1",
+      "source_path": "corpus/cp-guest-v1.md",
+      "title": "آیین‌نامهٔ مهمان پردیس",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": "2026-11-01"
+    },
+    {
+      "doc_id": "CP-GUEST",
+      "version": "2",
+      "source_path": "corpus/cp-guest-v2.md",
+      "title": "آیین‌نامهٔ مهمان پردیس",
+      "scope": "campus",
+      "effective_from": "2026-11-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-FAQ",
+      "version": "1",
+      "source_path": "corpus/cp-faq-v1.md",
+      "title": "پرسش‌های پرتکرار میز رزرو",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": "2026-11-01"
+    },
+    {
+      "doc_id": "CP-FAQ",
+      "version": "2",
+      "source_path": "corpus/cp-faq-v2.md",
+      "title": "پرسش‌های پرتکرار میز رزرو",
+      "scope": "campus",
+      "effective_from": "2026-11-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-HOURS",
+      "version": "1",
+      "source_path": "corpus/cp-hours-v1.md",
+      "title": "ساعت دسترسی ساختمان‌ها",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": "2026-12-01"
+    },
+    {
+      "doc_id": "CP-HOURS",
+      "version": "2",
+      "source_path": "corpus/cp-hours-v2.md",
+      "title": "ساعت دسترسی ساختمان‌ها",
+      "scope": "campus",
+      "effective_from": "2026-12-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-BOOKING",
+      "version": "1",
+      "source_path": "corpus/cp-booking-v1.md",
+      "title": "قوانین رزرو اتاق",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-EQUIP",
+      "version": "1",
+      "source_path": "corpus/cp-equip-v1.md",
+      "title": "امانت تجهیزات",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-FOOD",
+      "version": "1",
+      "source_path": "corpus/cp-food-v1.md",
+      "title": "خوردن و آشامیدن",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-EVENTS",
+      "version": "1",
+      "source_path": "corpus/cp-events-v1.md",
+      "title": "رویدادهای عمومی",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-CARD",
+      "version": "1",
+      "source_path": "corpus/cp-card-v1.md",
+      "title": "کارت تردد",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-NOISE",
+      "version": "1",
+      "source_path": "corpus/cp-noise-v1.md",
+      "title": "آرامش در ساختمان‌ها",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "CP-ROOMS",
+      "version": "1",
+      "source_path": "corpus/cp-rooms-v1.md",
+      "title": "راهنمای اتاق‌ها",
+      "scope": "campus",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "R17-ACCESS",
+      "version": "1",
+      "source_path": "corpus/r17-access-v1.md",
+      "title": "دسترسی اتاق R-17",
+      "scope": "R-17",
+      "effective_from": "2026-11-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "R18-ACCESS",
+      "version": "1",
+      "source_path": "corpus/r18-access-v1.md",
+      "title": "دسترسی اتاق R-18",
+      "scope": "R-18",
+      "effective_from": "2026-11-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "R22-ACCESS",
+      "version": "1",
+      "source_path": "corpus/r22-access-v1.md",
+      "title": "دسترسی اتاق R-22",
+      "scope": "R-22",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "R31-STUDIO",
+      "version": "1",
+      "source_path": "corpus/r31-studio-v1.md",
+      "title": "استودیو ضبط R-31",
+      "scope": "R-31",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "R08-LAB",
+      "version": "1",
+      "source_path": "corpus/r08-lab-v1.md",
+      "title": "آزمایشگاه R-08",
+      "scope": "R-08",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    },
+    {
+      "doc_id": "R45-HALL",
+      "version": "1",
+      "source_path": "corpus/r45-hall-v1.md",
+      "title": "تالار R-45",
+      "scope": "R-45",
+      "effective_from": "2026-09-01",
+      "effective_until": null
+    }
+  ]
+}

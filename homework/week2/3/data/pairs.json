@@ -1,0 +1,41 @@
+{
+  "pairs": [
+    "rq-d02",
+    "rq-d03",
+    "rq-d05",
+    "rq-d07",
+    "rq-d09",
+    "rq-d11",
+    "rq-d14",
+    "rq-d20"
+  ],
+  "reference_packs": {
+    "rq-d02": [
+      "ha:CP-GUEST@2#after-hours:925-1138",
+      "ha:R17-ACCESS@1#guest-exception:169-286"
+    ],
+    "rq-d03": [
+      "ha:CP-GUEST@2#after-hours:925-1138",
+      "ha:R17-ACCESS@1#guest-exception:169-286"
+    ],
+    "rq-d05": [
+      "ha:R31-STUDIO@1#quiet-hours:180-358"
+    ],
+    "rq-d07": [
+      "ha:R08-LAB@1#guests:221-275"
+    ],
+    "rq-d09": [
+      "ha:CP-BOOKING@1#cancellation:177-309"
+    ],
+    "rq-d11": [
+      "ha:CP-HOURS@2#weekdays:174-328"
+    ],
+    "rq-d14": [
+      "ha:R22-ACCESS@1#hours:155-212"
+    ],
+    "rq-d20": [
+      "ha:R18-ACCESS@1#equipment:152-247",
+      "ha:CP-EQUIP@1#projector-loan:160-323"
+    ]
+  }
+}

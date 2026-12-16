@@ -1,0 +1,118 @@
+{
+ "cancellation_place": [
+  "my_bookings"
+ ],
+ "damage_payer": [
+  "booking_owner"
+ ],
+ "daytime_guest_limit": [
+  "2"
+ ],
+ "free_cancellation_before": [
+  "2_hours"
+ ],
+ "friday": [
+  "closed"
+ ],
+ "guest_after_18": [
+  "one_guest_with_host",
+  "room_exception_only"
+ ],
+ "guest_wifi": [
+  "daily_code_from_security"
+ ],
+ "host_leaves_early": [
+  "guest_leaves_too"
+ ],
+ "host_must_accompany": [
+  "yes"
+ ],
+ "lost_card_action": [
+  "report_same_day"
+ ],
+ "lost_items_kept": [
+  "one_week"
+ ],
+ "max_booking_hours": [
+  "3"
+ ],
+ "meeting_room_food": [
+  "closed_drinks_only"
+ ],
+ "no_show_release_after": [
+  "15_minutes"
+ ],
+ "overstay_penalty": [
+  "one_point"
+ ],
+ "penalty_points_kept": [
+  "until_semester_end"
+ ],
+ "penalty_review_window": [
+  "3_working_days"
+ ],
+ "penalty_three_points": [
+  "two_weeks"
+ ],
+ "projector_loan_hours": [
+  "4"
+ ],
+ "r08_entry": [
+  "coat_and_closed_shoes"
+ ],
+ "r08_equipment_outside": [
+  "forbidden"
+ ],
+ "r08_guests": [
+  "none"
+ ],
+ "r08_location": [
+  "technical_building_ground_floor"
+ ],
+ "r13_projector": [
+  "none"
+ ],
+ "r17_equipment": [
+  "projector_and_whiteboard"
+ ],
+ "r17_guest_after_18": [
+  "one_guest_if_approval_recorded"
+ ],
+ "r18_equipment": [
+  "whiteboard_projector_on_loan"
+ ],
+ "r18_location": [
+  "central_building_second_floor"
+ ],
+ "r22_exam_weeks": [
+  "exams_only"
+ ],
+ "r22_hours": [
+  "10_to_17"
+ ],
+ "r31_equipment": [
+  "trained_only"
+ ],
+ "r31_loud_recording_after": [
+  "20"
+ ],
+ "r31_recording_guests": [
+  "2_without_host"
+ ],
+ "r45_afternoon_booking": [
+  "no"
+ ],
+ "r45_catering": [
+  "needs_coordination"
+ ],
+ "r71_use": [
+  "group_study_only"
+ ],
+ "weekday_close": [
+  "20",
+  "21"
+ ],
+ "weekly_hours": [
+  "6"
+ ]
+}

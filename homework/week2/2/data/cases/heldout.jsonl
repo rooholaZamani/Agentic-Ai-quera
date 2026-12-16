@@ -1,0 +1,16 @@
+{"as_of": "2026-10-20", "booking_id": null, "case_id": "rq-h01", "question": "در ۲۰ اکتبر بعد از ساعت ۶ عصر مهمان می‌شد آورد؟", "scope": "R-17", "slices": ["date_version_conflict", "persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": "B-140", "case_id": "rq-h02", "question": "برای رزرو B-140 که مجوز هماهنگی دارد، بعد از ۱۸ مهمان مجاز است؟", "scope": "R-17", "slices": ["paired_source"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h03", "question": "آیا اتاق R-18 بعد از ساعت ۱۸ استثنای مهمان دارد؟", "scope": "R-18", "slices": ["unanswerable", "exact_room_code"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h04", "question": "R-31 بعد از ساعت ۲۰ ضبط پرسروصدا ممنوع است؟", "scope": "R-31", "slices": ["exact_room_code"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h05", "question": "میکروفون استودیو را به هر کسی می‌دهند؟", "scope": "R-31", "slices": ["persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-12-10", "booking_id": null, "case_id": "rq-h06", "question": "ساختمان‌ها روز ۱۰ دسامبر چه ساعتی بسته می‌شوند؟", "scope": "campus", "slices": ["date_version_conflict", "persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h07", "question": "If I leave early, can my guest stay?", "scope": "campus", "slices": ["persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h08", "question": "R-18 کجاست؟", "scope": "R-18", "slices": ["exact_room_code"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h09", "question": "اگر تجهیزات امانتی خراب شود چه کسی پول می‌دهد؟", "scope": "campus", "slices": ["persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": "B-402", "case_id": "rq-h10", "question": "برای رزرو B-402 در آزمایشگاه R-08 می‌شود میکروفون را بیرون برد؟", "scope": "R-08", "slices": ["exact_room_code"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h11", "question": "هر نفر در هفته چند ساعت می‌تواند اتاق بگیرد؟", "scope": "campus", "slices": ["persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-10-15", "booking_id": null, "case_id": "rq-h12", "question": "وسایلی که در اتاق جا گذاشته‌ام کجا نگه داشته می‌شود؟", "scope": "campus", "slices": ["date_version_conflict", "persian_paraphrase"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h13", "question": "سگ راهنما در کتابخانه مجاز است؟", "scope": "campus", "slices": ["unanswerable"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": "B-141", "case_id": "rq-h14", "question": "برای رزرو B-141 در R-17 پروژکتور هست؟", "scope": "R-17", "slices": ["exact_room_code"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h15", "question": "پذیرایی در تالار R-45 آزاد است یا هماهنگی لازم دارد؟", "scope": "R-45", "slices": ["exact_room_code"], "split": "heldout"}
+{"as_of": "2026-11-20", "booking_id": null, "case_id": "rq-h16", "question": "For a booking in R-17 after 6 pm, how many guests are allowed?", "scope": "R-17", "slices": ["paired_source"], "split": "heldout"}

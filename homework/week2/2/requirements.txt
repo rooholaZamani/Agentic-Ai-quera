@@ -1,0 +1,2 @@
+# The exercise runs on the Python 3.12 standard library: nothing to install.
+# Optional, to run the same index on a real Chroma store: pip install -r requirements-chroma.txt

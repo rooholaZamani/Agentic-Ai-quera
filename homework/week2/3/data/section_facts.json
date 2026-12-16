@@ -1,0 +1,274 @@
+{
+ "CP-GUEST@1#after-hours": {
+  "guest_after_18": {
+   "value": "one_guest_with_host",
+   "evidence": "پس از ساعت ۱۸ ورود یک مهمان با حضور میزبان مجاز است."
+  }
+ },
+ "CP-GUEST@2#after-hours": {
+  "guest_after_18": {
+   "value": "room_exception_only",
+   "evidence": "پس از ساعت ۱۸ ورود مهمان فقط طبق استثنای رسمی همان اتاق مجاز است."
+  },
+  "host_must_accompany": {
+   "value": "yes",
+   "evidence": "میزبان ثبت‌شده باید همراه مهمان باشد."
+  }
+ },
+ "CP-FAQ@1#old-guest-faq": {
+  "guest_after_18": {
+   "value": "one_guest_with_host",
+   "evidence": "بعد از ۱۸ ورود یک مهمان با حضور میزبان امکان‌پذیر است."
+  }
+ },
+ "CP-FAQ@2#guest-faq": {
+  "guest_after_18": {
+   "value": "room_exception_only",
+   "evidence": "مهمان بعد از ساعت ۱۸ فقط در اتاق‌هایی پذیرفته می‌شود که استثنای رسمی دارند."
+  }
+ },
+ "R17-ACCESS@1#guest-exception": {
+  "r17_guest_after_18": {
+   "value": "one_guest_if_approval_recorded",
+   "evidence": "اتاق R-17 پس از ساعت ۱۸ می‌تواند تا یک مهمان بپذیرد، به شرط آنکه مجوز هماهنگی در رزرو ثبت شده باشد."
+  }
+ },
+ "R17-ACCESS@1#equipment": {
+  "r17_equipment": {
+   "value": "projector_and_whiteboard",
+   "evidence": "اتاق R-17 یک پروژکتور ثابت و یک وایت‌برد بزرگ دارد."
+  }
+ },
+ "CP-GUEST@1#daytime": {
+  "daytime_guest_limit": {
+   "value": "2",
+   "evidence": "از ساعت ۸ تا ۱۸، هر رزرو می‌تواند تا دو مهمان داشته باشد."
+  }
+ },
+ "CP-GUEST@2#daytime": {
+  "daytime_guest_limit": {
+   "value": "2",
+   "evidence": "از ساعت ۸ تا ۱۸، هر رزرو می‌تواند تا دو مهمان داشته باشد."
+  }
+ },
+ "R31-STUDIO@1#quiet-hours": {
+  "r31_loud_recording_after": {
+   "value": "20",
+   "evidence": "در استودیو R-31 از ساعت ۲۰ به بعد ضبط با صدای بلند ممنوع است"
+  }
+ },
+ "R31-STUDIO@1#guests": {
+  "r31_recording_guests": {
+   "value": "2_without_host",
+   "evidence": "در جلسه‌های ضبط حداکثر دو مهمان، بدون نیاز به میزبان، مجاز است."
+  }
+ },
+ "R31-STUDIO@1#equipment": {
+  "r31_equipment": {
+   "value": "trained_only",
+   "evidence": "میکروفون و هدفون استودیو فقط به کسانی تحویل داده می‌شود که دورهٔ آموزش استودیو را گذرانده‌اند."
+  }
+ },
+ "R08-LAB@1#guests": {
+  "r08_guests": {
+   "value": "none",
+   "evidence": "آزمایشگاه R-08 به هیچ عنوان مهمان نمی‌پذیرد."
+  }
+ },
+ "R08-LAB@1#safety": {
+  "r08_entry": {
+   "value": "coat_and_closed_shoes",
+   "evidence": "ورود به آزمایشگاه R-08 فقط با روپوش و کفش بسته مجاز است."
+  }
+ },
+ "R08-LAB@1#equipment": {
+  "r08_equipment_outside": {
+   "value": "forbidden",
+   "evidence": "فقط داخل همین اتاق استفاده می‌شود و بیرون بردن آن‌ها ممنوع است."
+  }
+ },
+ "CP-CARD@1#lost-card": {
+  "lost_card_action": {
+   "value": "report_same_day",
+   "evidence": "گم شدن کارت تردد را باید همان روز به نگهبانی اطلاع داد"
+  }
+ },
+ "CP-BOOKING@1#cancellation": {
+  "free_cancellation_before": {
+   "value": "2_hours",
+   "evidence": "رزرو را می‌توان تا دو ساعت پیش از شروع بدون جریمه لغو کرد."
+  }
+ },
+ "CP-FAQ@2#booking-cancel": {
+  "cancellation_place": {
+   "value": "my_bookings",
+   "evidence": "برای لغو رزرو به بخش «رزروهای من» در سامانه بروید"
+  }
+ },
+ "CP-BOOKING@1#no-show": {
+  "no_show_release_after": {
+   "value": "15_minutes",
+   "evidence": "اگر صاحب رزرو تا ۱۵ دقیقه پس از شروع حاضر نشود، رزرو خودبه‌خود آزاد می‌شود"
+  }
+ },
+ "CP-BOOKING@1#duration": {
+  "max_booking_hours": {
+   "value": "3",
+   "evidence": "هر رزرو حداکثر سه ساعت پشت سر هم طول می‌کشد."
+  },
+  "weekly_hours": {
+   "value": "6",
+   "evidence": "هر نفر در هفته روی هم حداکثر شش ساعت می‌تواند اتاق رزرو کند."
+  }
+ },
+ "CP-BOOKING@1#penalties": {
+  "penalty_three_points": {
+   "value": "two_weeks",
+   "evidence": "کسی که در یک نیم‌سال سه امتیاز منفی بگیرد، تا دو هفته نمی‌تواند رزرو تازه ثبت کند."
+  },
+  "penalty_points_kept": {
+   "value": "until_semester_end",
+   "evidence": "امتیازهای منفی تا پایان همان نیم‌سال در پرونده می‌مانند"
+  },
+  "penalty_review_window": {
+   "value": "3_working_days",
+   "evidence": "تا سه روز کاری از طریق همان بخش درخواست بازبینی بفرستد."
+  },
+  "overstay_penalty": {
+   "value": "one_point",
+   "evidence": "لغو دیرهنگام، حاضر نشدن سر جلسه، جا گذاشتن اتاق در وضعیت نامرتب و استفاده از اتاق بیش از زمان رزرو، هر کدام یک امتیاز منفی دارند."
+  }
+ },
+ "CP-GUEST@1#host-duties": {
+  "host_leaves_early": {
+   "value": "guest_leaves_too",
+   "evidence": "اگر میزبان زودتر از مهمان ساختمان را ترک کند، مهمان هم باید همراه او بیرون برود."
+  }
+ },
+ "CP-GUEST@2#host-duties": {
+  "host_leaves_early": {
+   "value": "guest_leaves_too",
+   "evidence": "اگر میزبان زودتر از مهمان ساختمان را ترک کند، مهمان هم باید همراه او بیرون برود."
+  }
+ },
+ "CP-ROOMS@1#r-08": {
+  "r08_location": {
+   "value": "technical_building_ground_floor",
+   "evidence": "آزمایشگاه R-08 در طبقهٔ همکف ساختمان فنی است."
+  }
+ },
+ "CP-ROOMS@1#r-13": {
+  "r13_projector": {
+   "value": "none",
+   "evidence": "این اتاق پروژکتور ندارد"
+  }
+ },
+ "CP-ROOMS@1#r-18": {
+  "r18_location": {
+   "value": "central_building_second_floor",
+   "evidence": "اتاق R-18 در طبقهٔ دوم ساختمان مرکزی"
+  }
+ },
+ "CP-ROOMS@1#r-71": {
+  "r71_use": {
+   "value": "group_study_only",
+   "evidence": "فقط برای مطالعهٔ گروهی رزرو می‌شود."
+  }
+ },
+ "CP-HOURS@1#weekdays": {
+  "weekday_close": {
+   "value": "21",
+   "evidence": "ساختمان‌های آموزشی از ساعت ۷:۳۰ تا ۲۱ باز هستند."
+  }
+ },
+ "CP-HOURS@2#weekdays": {
+  "weekday_close": {
+   "value": "20",
+   "evidence": "از ساعت ۷:۳۰ تا ۲۰ باز هستند."
+  }
+ },
+ "CP-HOURS@1#thursday-friday": {
+  "friday": {
+   "value": "closed",
+   "evidence": "جمعه‌ها تعطیل‌اند."
+  }
+ },
+ "CP-HOURS@2#thursday-friday": {
+  "friday": {
+   "value": "closed",
+   "evidence": "جمعه‌ها تعطیل‌اند."
+  }
+ },
+ "CP-EQUIP@1#projector-loan": {
+  "projector_loan_hours": {
+   "value": "4",
+   "evidence": "پروژکتور قابل‌حمل را می‌توان حداکثر برای چهار ساعت از دفتر خدمات آموزشی امانت گرفت."
+  }
+ },
+ "CP-EQUIP@1#damage": {
+  "damage_payer": {
+   "value": "booking_owner",
+   "evidence": "هزینهٔ خسارت تجهیزات امانتی به عهدهٔ صاحب رزرو است."
+  }
+ },
+ "R18-ACCESS@1#equipment": {
+  "r18_equipment": {
+   "value": "whiteboard_projector_on_loan",
+   "evidence": "اتاق R-18 وایت‌برد دارد. پروژکتور این اتاق را باید از دفتر خدمات آموزشی امانت گرفت."
+  }
+ },
+ "R22-ACCESS@1#hours": {
+  "r22_hours": {
+   "value": "10_to_17",
+   "evidence": "اتاق R-22 فقط از ساعت ۱۰ تا ۱۷ باز است."
+  }
+ },
+ "R22-ACCESS@1#exams": {
+  "r22_exam_weeks": {
+   "value": "exams_only",
+   "evidence": "اتاق R-22 در هفته‌های امتحانات فقط برای برگزاری آزمون رزرو می‌شود."
+  }
+ },
+ "R45-HALL@1#hours": {
+  "r45_afternoon_booking": {
+   "value": "no",
+   "evidence": "بعدازظهرها رزرو نمی‌شود."
+  }
+ },
+ "R45-HALL@1#catering": {
+  "r45_catering": {
+   "value": "needs_coordination",
+   "evidence": "پذیرایی در تالار R-45 فقط با هماهنگی واحد رفاهی ممکن است."
+  }
+ },
+ "CP-FOOD@1#meeting-rooms": {
+  "meeting_room_food": {
+   "value": "closed_drinks_only",
+   "evidence": "در اتاق‌های جلسه فقط نوشیدنی در ظرف دربسته مجاز است."
+  }
+ },
+ "CP-EVENTS@1#food": {
+  "meeting_room_food": {
+   "value": "closed_drinks_only",
+   "evidence": "در اتاق‌های جلسه فقط نوشیدنی در ظرف دربسته مجاز است."
+  }
+ },
+ "CP-FAQ@1#wifi": {
+  "guest_wifi": {
+   "value": "daily_code_from_security",
+   "evidence": "شبکهٔ بی‌سیم مهمان با کد روزانه‌ای فعال می‌شود که نگهبانی ساختمان مرکزی می‌دهد."
+  }
+ },
+ "CP-FAQ@2#wifi": {
+  "guest_wifi": {
+   "value": "daily_code_from_security",
+   "evidence": "شبکهٔ بی‌سیم مهمان با کد روزانه‌ای فعال می‌شود که نگهبانی ساختمان مرکزی می‌دهد."
+  }
+ },
+ "CP-FAQ@1#lost-items": {
+  "lost_items_kept": {
+   "value": "one_week",
+   "evidence": "وسایلی که در اتاق‌ها جا می‌ماند تا یک هفته در نگهبانی ساختمان مرکزی نگه داشته می‌شود."
+  }
+ }
+}
